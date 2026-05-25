@@ -2,6 +2,8 @@ import { desc, eq } from "drizzle-orm";
 import { NextResponse } from "next/server";
 import { getDb } from "@/db";
 import { inventoryItems } from "@/db/schema";
+
+export const dynamic = "force-dynamic";
 import { publicApiError } from "@/lib/api-error";
 import { isCloudinaryConfigured, uploadImage } from "@/lib/cloudinary";
 import { parseInventoryForm, validateInventoryForm } from "@/lib/inventory";

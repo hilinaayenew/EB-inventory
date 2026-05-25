@@ -3,6 +3,8 @@ import { NextResponse } from "next/server";
 import { getDb } from "@/db";
 import { inventoryItems, stockTransactions } from "@/db/schema";
 import { publicApiError } from "@/lib/api-error";
+
+export const dynamic = "force-dynamic";
 import {
   deleteImage,
   isCloudinaryConfigured,
